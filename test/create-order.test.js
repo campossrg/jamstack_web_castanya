@@ -1,10 +1,100 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const path = require("node:path");
 
 function freshRequire(modulePath) {
   delete require.cache[require.resolve(modulePath)];
   return require(modulePath);
 }
+
+test("shipping policy is enforced before persisting a new order", async (t) => {
+  process.env.SUPABASE_URL = "https://example.supabase.co";
+  process.env.SUPABASE_SERVICE_ROLE_KEY = "service-role";
+
+  const validSettings = { minimumAmount: 50, cost: 11.4 };
+  const submit = (customer = {}) => ({
+    httpMethod: "POST",
+    body: JSON.stringify({
+      items: [{ sku: "test", quantity: 1 }],
+      shippingAmount: 0,
+      totalAmount: 0,
+      customer: {
+        name: "Buyer", email: "buyer@example.com", phone: "+34123456789",
+        address: "Carrer Major 1", city: "Viladrau", postalCode: "17406",
+        country: "Espanya", ...customer,
+      },
+    }),
+  });
+  let price;
+  let settings;
+  let inserts;
+  const readFileSync = fs.readFileSync;
+  t.mock.method(fs, "readFileSync", (file, ...args) => {
+    switch (path.basename(String(file))) {
+      case "products.json":
+        return JSON.stringify({ list: [{
+          slug: "test", name: "Test", variants: [{ sku: "test", label: "Test", price, vatRate: 0.21 }],
+        }] });
+      case "shopSettings.json":
+        return JSON.stringify({ shipping: settings });
+      default:
+        return readFileSync(file, ...args);
+    }
+  });
+  t.mock.method(global, "fetch", async (url, options) => {
+    if (url.includes("/rest/v1/orders?select=*")) {
+      inserts.push(JSON.parse(options.body));
+      return { ok: true, json: async () => [{ id: "order-1" }] };
+    }
+    assert.ok(url.includes("/rest/v1/order_items"), url);
+    return { ok: true };
+  });
+  const { handler } = freshRequire("../netlify/functions/create-order.js");
+
+  for (const [amount, fee, isPickup] of [
+    [18, 11.4, false], [49.99, 11.4, false], [50, 11.4, false],
+    [50.01, 0, false], [18, 0, true], [50, 0, true], [50.01, 0, true],
+  ]) {
+    await t.test(`${isPickup ? "pickup" : "delivery"} at €${amount} charges €${fee}`, async () => {
+      price = amount;
+      settings = validSettings;
+      inserts = [];
+      const response = await handler(submit(isPickup
+        ? { isPickup: "on", pickupStore: "Viladrau" }
+        : {}));
+      assert.equal(response.statusCode, 200);
+      assert.equal(inserts.length, 1);
+      const total = Number((amount + fee).toFixed(2));
+      assert.equal(inserts[0].subtotal_amount, amount);
+      assert.equal(inserts[0].shipping_amount, fee);
+      assert.equal(inserts[0].total_amount, total);
+      assert.equal(inserts[0].fulfillment_method, isPickup ? "pickup" : "shipping");
+      assert.equal(JSON.parse(response.body).order.totalAmount, total);
+    });
+  }
+
+  for (const [label, invalid] of [
+    ["missing shipping settings", undefined],
+    ["missing fee", { minimumAmount: 50 }],
+    ["zero fee", { ...validSettings, cost: 0 }],
+    ["negative fee", { ...validSettings, cost: -11.4 }],
+    ["non-numeric fee", { ...validSettings, cost: "invalid" }],
+    ["fractional cent fee", { ...validSettings, cost: 0.001 }],
+    ["missing cutoff", { cost: 11.4 }],
+    ["zero cutoff", { ...validSettings, minimumAmount: 0 }],
+    ["null cutoff", { ...validSettings, minimumAmount: null }],
+  ]) {
+    await t.test(`${label} blocks order creation`, async () => {
+      price = 18;
+      settings = invalid;
+      inserts = [];
+      const response = await handler(submit());
+      assert.equal(response.statusCode, 500);
+      assert.equal(inserts.length, 0);
+    });
+  }
+});
 
 test("create-order handler stores pickup fulfillment fields", async () => {
   process.env.SUPABASE_URL = "https://example.supabase.co";

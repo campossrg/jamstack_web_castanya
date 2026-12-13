@@ -13,9 +13,9 @@ Currently, Castanya de Viladrau ships within Spanish territory. The delivery det
 
 ## Shipping cost
 
-Shipments require a minimum order of **€50.00**. Orders with in-store pickup can be processed below this amount.
+Home delivery is free on orders over **€50.00**. In-store pickup is free.
 
-If the order amount does not reach **€50.00** and you prefer home delivery, a shipping cost of **€11.40** will be added. This amount is calculated automatically during the checkout process and is shown before confirming the order.
+If the order amount is **€50.00** or less and you prefer home delivery, a shipping cost of **€11.40** will be added. This amount is calculated automatically during the checkout process and is shown before confirming the order.
 
 ## In-store pickup
 

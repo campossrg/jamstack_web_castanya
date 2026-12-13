@@ -101,13 +101,15 @@ function loadShippingSettings() {
   const filePath = path.join(process.cwd(), "src", "_data", "shopSettings.json");
   const raw = fs.readFileSync(filePath, "utf8");
   const parsed = JSON.parse(raw);
-  const minimumAmount = Number(parsed?.shipping?.minimumAmount);
-  const cost = Number(parsed?.shipping?.cost);
+  const { minimumAmount, cost } = parsed?.shipping ?? {};
+  const isPositiveMoney = (value) =>
+    Number.isFinite(value) && value > 0 && value === Number(value.toFixed(2));
 
-  return {
-    minimumAmount: Number.isFinite(minimumAmount) ? minimumAmount : 50,
-    cost: Number.isFinite(cost) ? cost : 0,
-  };
+  if (!isPositiveMoney(minimumAmount) || !isPositiveMoney(cost)) {
+    throw new Error("Invalid shipping settings");
+  }
+
+  return { minimumAmount, cost };
 }
 
 function validateCustomer(customer) {
@@ -280,7 +282,7 @@ exports.handler = async (event) => {
     const shippingSettings = loadShippingSettings();
     const shippingAmount =
       validatedCustomer.fulfillmentMethod === "shipping" &&
-      subtotalAmount < shippingSettings.minimumAmount
+      subtotalAmount <= shippingSettings.minimumAmount
         ? shippingSettings.cost
         : 0;
     const totalAmount = Number((subtotalAmount + shippingAmount).toFixed(2));

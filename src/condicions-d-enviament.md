@@ -12,9 +12,9 @@ Actualment, Castanya de Viladrau tramita enviaments dins del territori espanyol.
 
 ## Cost d'enviament
 
-Els enviaments requereixen una comanda minima de **50,00 €**. Les comandes amb recollida a botiga es poden tramitar per sota d'aquest import.
+L’enviament a domicili és gratuït per a comandes de més de **50,00 €**. La recollida a botiga és gratuïta.
 
-Si l'import de la comanda no arriba als **50,00 €** i prefereixes rebre-la a domicili, s'hi afegira un cost d'enviament de **11,40 €**. Aquest import es calcula automaticament durant el proces de compra i es mostra abans de confirmar la comanda.
+Si l'import de la comanda no supera els **50,00 €** i prefereixes rebre-la a domicili, s'hi afegira un cost d'enviament de **11,40 €**. Aquest import es calcula automaticament durant el proces de compra i es mostra abans de confirmar la comanda.
 
 ## Recollida a botiga
 

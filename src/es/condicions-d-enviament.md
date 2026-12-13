@@ -13,9 +13,9 @@ Actualmente, Castanya de Viladrau tramita envios dentro del territorio español.
 
 ## Coste de envio
 
-Los envios requieren un pedido minimo de **50,00 €**. Los pedidos con recogida en tienda se pueden tramitar por debajo de este importe.
+El envío a domicilio es gratuito para pedidos de más de **50,00 €**. La recogida en tienda es gratuita.
 
-Si el importe del pedido no llega a los **50,00 €** y prefieres recibirlo a domicilio, se añadira un coste de envio de **11,40 €**. Este importe se calcula automaticamente durante el proceso de compra y se muestra antes de confirmar el pedido.
+Si el importe del pedido no supera los **50,00 €** y prefieres recibirlo a domicilio, se añadira un coste de envio de **11,40 €**. Este importe se calcula automaticamente durante el proceso de compra y se muestra antes de confirmar el pedido.
 
 ## Recogida en tienda
 

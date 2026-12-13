@@ -66,7 +66,7 @@ document.addEventListener("DOMContentLoaded", () => {
       cartItemQtyAria: "Quantitat",
       cartItemRemove: "Eliminar",
       shippingWarning: (min, cost) =>
-        `Com que la comanda no arriba als ${min}, s'hi afegira un cost d'enviament de ${cost}. Tambe pots seleccionar recollida a botiga per evitar-lo.`,
+        `Com que la comanda no supera els ${min}, s'hi afegira un cost d'enviament de ${cost}. Tambe pots seleccionar recollida a botiga per evitar-lo.`,
       checkoutCartEmpty:
         "La cistella esta buida. Afegeix-hi algun producte abans de continuar.",
       checkoutInvalidSku:
@@ -168,7 +168,7 @@ document.addEventListener("DOMContentLoaded", () => {
       cartItemQtyAria: "Cantidad",
       cartItemRemove: "Eliminar",
       shippingWarning: (min, cost) =>
-        `Como el pedido no llega a ${min}, se anadira un coste de envio de ${cost}. Tambien puedes seleccionar recogida en tienda para evitarlo.`,
+        `Como el pedido no supera los ${min}, se anadira un coste de envio de ${cost}. Tambien puedes seleccionar recogida en tienda para evitarlo.`,
       checkoutCartEmpty:
         "La cesta esta vacia. Anade algun producto antes de continuar.",
       checkoutInvalidSku:
@@ -269,7 +269,7 @@ document.addEventListener("DOMContentLoaded", () => {
       cartItemQtyAria: "Quantity",
       cartItemRemove: "Remove",
       shippingWarning: (min, cost) =>
-        `Since the order doesn't reach ${min}, a shipping cost of ${cost} will be added. You can also select store pickup to avoid it.`,
+        `Since the order is ${min} or less, a shipping cost of ${cost} will be added. You can also select store pickup to avoid it.`,
       checkoutCartEmpty:
         "The cart is empty. Add a product before continuing.",
       checkoutInvalidSku:
@@ -2542,11 +2542,13 @@ document.addEventListener("DOMContentLoaded", () => {
     };
 
     const getCartSubtotal = (cart) => {
-      return cart.items.reduce(
+      const cents = cart.items.reduce(
         (sum, item) =>
-          sum + Number(item.unitPrice || 0) * Number(item.quantity || 0),
+          sum +
+          Math.round(Number(item.unitPrice || 0) * Number(item.quantity || 0) * 100),
         0,
       );
+      return cents / 100;
     };
 
     const updateCartCount = () => {
@@ -2616,7 +2618,7 @@ document.addEventListener("DOMContentLoaded", () => {
       return cart.items
         .map(
           (item) =>
-            `${String(item.sku || "").trim()}:${Number(item.quantity || 0)}`,
+            `${String(item.sku || "").trim()}:${Number(item.quantity || 0)}:${Number(item.unitPrice || 0)}`,
         )
         .sort()
         .join("|");
@@ -3194,7 +3196,7 @@ document.addEventListener("DOMContentLoaded", () => {
         if (
           !cart.items.length ||
           isPickup ||
-          subtotal >= shippingMinimumAmount
+          subtotal > shippingMinimumAmount
         ) {
           shippingWarningNode.hidden = true;
           shippingWarningNode.textContent = "";
@@ -3248,7 +3250,7 @@ document.addEventListener("DOMContentLoaded", () => {
         const subtotal = getCartSubtotal(sellable);
         const isPickup = pickupCheckbox?.checked;
         const shippingFee =
-          hasItems && !isPickup && subtotal < shippingMinimumAmount
+          hasItems && !isPickup && subtotal <= shippingMinimumAmount
             ? shippingCost
             : 0;
         const total = subtotal + shippingFee;
@@ -3508,13 +3510,29 @@ document.addEventListener("DOMContentLoaded", () => {
             checkoutMessage.textContent = t.checkoutCreatingOrder;
           }
 
+          // Bind a retry to the exact checkout without storing personal details twice.
+          let checkoutFingerprint = null;
+          if (window.crypto?.subtle) {
+            const checkoutDetails = JSON.stringify([
+              payload,
+              pageLang,
+              shippingMinimumAmount,
+              shippingCost,
+            ]);
+            const digest = await window.crypto.subtle.digest(
+              "SHA-256",
+              new TextEncoder().encode(checkoutDetails),
+            );
+            checkoutFingerprint = Array.from(new Uint8Array(digest)).join(".");
+          }
+
           let order = null;
           if (
+            checkoutFingerprint &&
             existingSession?.orderId &&
             existingSession?.publicOrderCode &&
             existingSession?.cartFingerprint === cartFingerprint &&
-            existingSession?.customerEmail === payload.email &&
-            existingSession?.paymentMethod === payload.paymentMethod
+            existingSession?.checkoutFingerprint === checkoutFingerprint
           ) {
             order = {
               id: existingSession.orderId,
@@ -3533,9 +3551,8 @@ document.addEventListener("DOMContentLoaded", () => {
             saveCheckoutSession({
               orderId: order.id,
               publicOrderCode: order.publicOrderCode,
-              customerEmail: payload.email,
-              paymentMethod: payload.paymentMethod,
               cartFingerprint,
+              checkoutFingerprint,
               createdAt: new Date().toISOString(),
             });
           }

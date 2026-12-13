@@ -116,13 +116,13 @@
       "name": "Cervesa de castanya",
       "currency": "EUR",
       "image": "/assets/images/products/cervesa-de-castanya.jpeg",
-      "outOfStock": false,
+      "outOfStock": true,
       "variants": [
         {
           "sku": "ce013",
           "label": "Ampolla de 33 cl · 5,1% vol.",
           "price": 4.01,
-          "outOfStock": false
+          "outOfStock": true
         }
       ]
     },
