@@ -3,6 +3,7 @@ permalink: /shop/products/cervesa-de-castanya/
 layout: product
 title: Cervesa de castanya
 tagline: Beguda artesana amb castanya i gust de territori.
+outOfStock: true
 categories:
   - begudes
   - elaborats-de-castanyes
