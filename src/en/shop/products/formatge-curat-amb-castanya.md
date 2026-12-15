@@ -5,6 +5,7 @@ permalink: /en/shop/products/formatge-curat-amb-castanya/
 title: "Cured Cheese with Chestnut"
 description: "Ideal to accompany salads, appetisers and toast."
 tagline: "An artisan selection of local products with chestnut."
+subdescription: "Cured cheese with chestnut, ideal for salads, appetisers and toast."
 categories:
   - elaborats-de-castanyes
   - productes-estrella

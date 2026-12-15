@@ -5,6 +5,7 @@ permalink: /es/shop/products/lot-sabors-del-montseny/
 title: "Lote Sabores del Montseny"
 description: "Una cata de territorio con quesos y elaborados cárnicos donde la castaña aporta un toque singular y profundo."
 tagline: "Una selección gourmet para compartir en la mesa."
+subdescription: "Quesos y elaborados cárnicos donde la castaña aporta un toque singular."
 categories:
   - packs
 consumptionMoments:

@@ -5,6 +5,7 @@ permalink: /es/shop/products/farina-de-castanya/
 title: "Harina de castaña"
 description: "Proviene de la castaña deshidratada y está elaborada con molino de piedra. Apta para celíacos. Ideal para elaborar pan, galletas, pasteles, crepes, bechamel, flanes y salsas, así como para espesar o elaborar cremas y sopas."
 tagline: "Castaña de Viladrau transformada con cuidado artesanal."
+subdescription: "Harina de molino de piedra, apta para celíacos, para pan, galletas y pasteles."
 categories:
   - castanyes
   - productes-estrella
@@ -54,6 +55,6 @@ Es un astringente natural si no se cocina. Muy recomendada para personas diabét
 
 ### Formatos disponibles
 
-- **FA010** · Bolsita de 200 g · 4,20 €
+- Bolsita de 200 g · 4,20 €
 
-- **FA012** · Bolsa de 1 kg · 19,00 €
+- Bolsa de 1 kg · 19,00 €

@@ -5,6 +5,7 @@ permalink: /en/shop/products/crema-de-castanya/
 title: "Chestnut Cream"
 description: "Ideal to accompany meats, sauteed vegetables and toast. Sugar-free; its sweetness is mild, similar to baked sweet potato."
 tagline: "A sweet, handcrafted preparation to enjoy chestnuts all year round."
+subdescription: "Sugar-free cream with a gentle sweetness, to pair with meats, sofritos and toast."
 categories:
   - elaborats-de-castanyes
   - cremes

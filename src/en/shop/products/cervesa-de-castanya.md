@@ -5,6 +5,7 @@ permalink: /en/shop/products/cervesa-de-castanya/
 title: "Chestnut Beer"
 description: "Top-fermented beer. Unpasteurised. May develop sediment due to the presence of yeast. Bottle-conditioned beer."
 tagline: "An artisan drink with chestnut and a taste of the land."
+subdescription: "Top-fermented craft chestnut beer, re-fermented in the bottle."
 categories:
   - begudes
   - elaborats-de-castanyes

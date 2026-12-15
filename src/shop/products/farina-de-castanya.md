@@ -4,6 +4,7 @@ permalink: /shop/products/farina-de-castanya/
 title: "Farina de castanya"
 description: "Prové de la castanya deshidratada i està elaborada amb molí de pedra. Apta per a celíacs. Ideal per elaborar pa, galetes, pastissos, creps, beixamel, flams i salses, així com per espessir o elaborar cremes i sopes."
 tagline: "Castanya de Viladrau transformada amb cura artesanal."
+subdescription: "Farina de molí de pedra, apta per a celíacs, per a pa, galetes i pastissos."
 categories:
   - castanyes
   - productes-estrella
@@ -53,6 +54,6 @@ Prové de la castanya deshidratada i està elaborada amb molí de pedra. Apta pe
 
 ### Formats disponibles
 
-- **FA010** · Bosseta de 200 g · 4,20 €
+- Bosseta de 200 g · 4,20 €
 
-- **FA012** · Bossa d’1 kg · 19,00 €
+- Bossa d’1 kg · 19,00 €

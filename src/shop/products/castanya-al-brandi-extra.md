@@ -3,6 +3,7 @@ permalink: /shop/products/castanya-al-brandi-extra/
 layout: product
 title: Castanya al brandi extra
 tagline: Elaboració dolça i artesana per gaudir la castanya tot l’any.
+subdescription: "Castanyes de mida gran macerades en brandi, per a postres i moments especials."
 categories:
   - elaborats-de-castanyes
   - dolcos

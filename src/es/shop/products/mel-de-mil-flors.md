@@ -5,6 +5,7 @@ permalink: /es/shop/products/mel-de-mil-flors/
 title: "Miel de mil flores"
 description: "Miel de color suave."
 tagline: "Miel de carácter intenso vinculada al paisaje del Montseny."
+subdescription: "Miel de color suave y sabor delicado."
 categories:
   - elaborats-de-castanyes
   - dolcos

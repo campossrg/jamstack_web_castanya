@@ -5,6 +5,7 @@ permalink: /es/shop/products/lot-cremes-del-bosc/
 title: "Lote Cremas del Bosque"
 description: "Una selección cremosa y reconfortante de preparaciones de castaña para untar, cocinar y disfrutar sin prisas."
 tagline: "Texturas suaves con todo el sabor del Montseny."
+subdescription: "Preparaciones cremosas de castaña para untar, cocinar y disfrutar sin prisa."
 categories:
   - packs
 consumptionMoments:

@@ -5,6 +5,7 @@ permalink: /es/shop/products/lot-begudes-del-montseny/
 title: "Lote Bebidas del Montseny"
 description: "Una selección para brindar con el carácter del bosque: cervezas artesanas y licor de castaña para compartir en buena compañía."
 tagline: "Sabores líquidos con alma de castaña."
+subdescription: "Cervezas artesanas y licor de castaña para brindar en buena compañía."
 categories:
   - packs
 consumptionMoments:

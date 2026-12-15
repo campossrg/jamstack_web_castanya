@@ -5,6 +5,7 @@ permalink: /es/shop/products/mel-de-bruc/
 title: "Miel de brezo"
 description: "Miel de color caoba."
 tagline: "Miel de carácter intenso vinculada al paisaje del Montseny."
+subdescription: "Miel de color caoba, de carácter intenso."
 categories:
   - elaborats-de-castanyes
   - dolcos

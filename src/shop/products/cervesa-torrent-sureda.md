@@ -3,6 +3,7 @@ permalink: /shop/products/cervesa-torrent-sureda/
 layout: product
 title: Cervesa Torrent “Sureda”
 tagline: Beguda artesana amb castanya i gust de territori.
+subdescription: "Cervesa inspirada en els ingredients d'un bosc de suredes mediterrani."
 outOfStock: true
 categories:
   - begudes

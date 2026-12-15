@@ -5,6 +5,7 @@ permalink: /en/shop/products/melmelada-de-castanya/
 title: "Chestnut Jam"
 description: "Sweet in flavour, with the texture of small chestnut pieces. Ideal to accompany toast and cheese, and also for baking."
 tagline: "A sweet, handcrafted preparation to enjoy chestnuts all year round."
+subdescription: "Sweet jam with pieces of chestnut, for toast, cheese and baking."
 categories:
   - elaborats-de-castanyes
   - dolcos
@@ -49,6 +50,6 @@ Sweet in flavour, with the texture of small chestnut pieces. Ideal to accompany 
 
 ### Available formats
 
-- **ML010** · 120 g jar · 6.11 €
+- 120 g jar · 6.11 €
 
-- **ML011** · 275 g jar · 6.11 €
+- 275 g jar · 6.11 €

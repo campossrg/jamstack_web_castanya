@@ -3,6 +3,7 @@ permalink: /shop/products/licor-de-castanya/
 layout: product
 title: Licor de castanya
 tagline: Beguda artesana amb castanya i gust de territori.
+subdescription: "Licor de castanya per acompanyar postres, fruits secs i castanyes."
 categories:
   - begudes
   - elaborats-de-castanyes

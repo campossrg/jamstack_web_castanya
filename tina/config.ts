@@ -168,15 +168,23 @@ export default defineConfig({
           {
             type: "string",
             name: "title",
-            label: "Product Name",
+            label: "Title",
             isTitle: true,
             required: true,
           },
           {
             type: "string",
             name: "tagline",
-            label: "Tagline",
+            label: "Description",
+            description: "Second line under the product title.",
             required: true,
+          },
+          {
+            type: "string",
+            name: "subdescription",
+            label: "Subdescription",
+            description: "Short third line under the description.",
+            ui: { component: "textarea" },
           },
           {
             type: "boolean",

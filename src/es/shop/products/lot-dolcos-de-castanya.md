@@ -5,6 +5,7 @@ permalink: /es/shop/products/lot-dolcos-de-castanya/
 title: "Lote Dulce de Castaña"
 description: "Una caja de pequeños placeres con marron glacé, mermeladas y cremas para celebrar la cara más golosa de la castaña."
 tagline: "Un regalo dulce con el sabor del bosque."
+subdescription: "Marron glacé, mermeladas y cremas en una caja de pequeños placeres."
 categories:
   - packs
 consumptionMoments:

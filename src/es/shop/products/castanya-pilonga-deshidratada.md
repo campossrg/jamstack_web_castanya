@@ -5,6 +5,7 @@ permalink: /es/shop/products/castanya-pilonga-deshidratada/
 title: "Castaña pilonga deshidratada"
 description: "Castaña seca conocida también como “pilonga”. Debe hidratarse previamente un mínimo de 8 horas. Una vez hidratada, se puede comer directamente, añadir a ensaladas, elaborar bebida vegetal, hacer cremas, guisos, arroces o sopas."
 tagline: "Castaña de Viladrau transformada con cuidado artesanal."
+subdescription: "Castaña seca, también conocida como pilonga; hay que hidratarla antes de consumirla."
 categories:
   - castanyes
 consumptionMoments:
@@ -51,6 +52,6 @@ Se puede comer cruda, chupándola como un caramelo. Excelente para acompañar es
 
 ### Formatos disponibles
 
-- **SE010** · Bolsa de 200 g · 4,20 €
+- Bolsa de 200 g · 4,20 €
 
-- **SE0101** · Bolsa de 1 kg · 19,00 €
+- Bolsa de 1 kg · 19,00 €

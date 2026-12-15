@@ -5,6 +5,7 @@ permalink: /en/shop/products/flocs-de-castanya/
 title: "Chestnut Flakes"
 description: "Dehydrated chestnut, thinly sliced. Ideal for breakfasts, to mix into yoghurt, to make porridge or as a topping for creams and soups."
 tagline: "Castanya de Viladrau, crafted with artisan care."
+subdescription: "Dehydrated, thinly flaked chestnut, ideal for breakfasts, yoghurt and porridge."
 categories:
   - castanyes
 consumptionMoments:
@@ -56,6 +57,6 @@ Store in a cool, dry place, protected from odours and direct sunlight.
 
 ### Available formats
 
-- **888FC010** · 150 g bag · 4.30 €
+- 150 g bag · 4.30 €
 
-- **888FC011** · 500 g bag · 16.00 €
+- 500 g bag · 16.00 €

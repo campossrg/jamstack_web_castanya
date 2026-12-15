@@ -3,6 +3,7 @@ permalink: /shop/products/cervesa-de-castanya-sense-alcohol/
 layout: product
 title: Cervesa de castanya sense alcohol
 tagline: Beguda artesana amb castanya i gust de territori.
+subdescription: "Cervesa artesana d'alta fermentació amb castanya, sense alcohol."
 outOfStock: true
 categories:
   - begudes

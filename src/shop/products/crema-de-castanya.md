@@ -4,6 +4,7 @@ permalink: /shop/products/crema-de-castanya/
 title: "Crema de castanya"
 description: "Ideal per acompanyar carns, sofregits i torrades. Sense sucre; la seva dolçor és suau i similar a la del moniato al forn."
 tagline: "Elaboració dolça i artesana per gaudir la castanya tot l’any."
+subdescription: "Crema sense sucre, de dolçor suau, per acompanyar carns, sofregits i torrades."
 categories:
   - elaborats-de-castanyes
   - cremes

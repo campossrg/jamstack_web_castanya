@@ -4,6 +4,7 @@ permalink: /shop/products/mel-de-mil-flors/
 title: "Mel de mil flors"
 description: "Mel de color suau."
 tagline: "Mel de caràcter intens vinculada al paisatge del Montseny."
+subdescription: "Mel de color suau i sabor delicat."
 categories:
   - elaborats-de-castanyes
   - dolcos

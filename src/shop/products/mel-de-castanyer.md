@@ -4,6 +4,7 @@ permalink: /shop/products/mel-de-castanyer/
 title: "Mel de castanyer"
 description: "Mel de color fosc. Rica en minerals, afavoreix la circulació de la sang."
 tagline: "Mel de caràcter intens vinculada al paisatge del Montseny."
+subdescription: "Mel de color fosc, rica en minerals i d'aroma intens."
 categories:
   - elaborats-de-castanyes
   - dolcos
@@ -56,6 +57,6 @@ Mel de color fosc. Rica en minerals, afavoreix la circulació de la sang. Ideal 
 
 ### Formats disponibles
 
-- **ME011** · Pot de 50 g · 1,90 €
+- Pot de 50 g · 1,90 €
 
-- **ME010** · Pot de 500 g · 8,90 €
+- Pot de 500 g · 8,90 €

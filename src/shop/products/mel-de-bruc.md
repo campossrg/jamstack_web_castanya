@@ -4,6 +4,7 @@ permalink: /shop/products/mel-de-bruc/
 title: "Mel de bruc"
 description: "Mel de color caoba."
 tagline: "Mel de caràcter intens vinculada al paisatge del Montseny."
+subdescription: "Mel de color caoba, de caràcter intens."
 categories:
   - elaborats-de-castanyes
   - dolcos

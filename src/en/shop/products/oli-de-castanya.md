@@ -5,6 +5,7 @@ permalink: /en/shop/products/oli-de-castanya/
 title: "Chestnut Oil"
 description: "An arbequina olive oil macerated with our mini-calibre chestnut for six months."
 tagline: "An artisan selection of local products with chestnut."
+subdescription: "Arbequina olive oil macerated with chestnut for six months."
 categories:
   - elaborats-de-castanyes
 consumptionMoments:

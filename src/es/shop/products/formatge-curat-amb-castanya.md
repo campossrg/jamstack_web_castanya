@@ -5,6 +5,7 @@ permalink: /es/shop/products/formatge-curat-amb-castanya/
 title: "Queso curado con castaña"
 description: "Ideal para acompañar ensaladas, aperitivos y tostadas."
 tagline: "Selección artesana de productos locales con castaña."
+subdescription: "Queso curado con castaña, ideal para ensaladas, aperitivos y tostadas."
 categories:
   - elaborats-de-castanyes
   - productes-estrella

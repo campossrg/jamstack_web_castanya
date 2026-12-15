@@ -5,6 +5,7 @@ permalink: /en/shop/products/lot-cremes-del-bosc/
 title: "Forest Creams Set"
 description: "A creamy, comforting selection of chestnut preparations to spread, cook and enjoy unhurried."
 tagline: "Smooth textures with all the flavour of Montseny."
+subdescription: "Creamy chestnut preparations to spread, cook with and enjoy slowly."
 categories:
   - packs
 consumptionMoments:

@@ -5,6 +5,7 @@ permalink: /en/shop/products/mel-de-bruc/
 title: "Heather Honey"
 description: "Mahogany-coloured honey."
 tagline: "A bold, characterful honey tied to the Montseny landscape."
+subdescription: "Mahogany-coloured honey with an intense character."
 categories:
   - elaborats-de-castanyes
   - dolcos

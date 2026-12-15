@@ -2,6 +2,7 @@
 layout: product
 title: Botifarra de Castanya
 tagline: Botifarra Castanya
+subdescription: "Botifarra artesana de porc amb castanya, ideal per a la planxa o la brasa."
 categories:
   - elaborats-de-castanyes
 consumptionMoments:

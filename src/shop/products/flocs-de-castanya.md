@@ -3,6 +3,7 @@ permalink: /shop/products/flocs-de-castanya/
 layout: product
 title: Flocs de castanya
 tagline: Castanya de Viladrau transformada amb cura artesanal.
+subdescription: "Castanya deshidratada i laminada, ideal per a esmorzars, iogurts i porridge."
 categories:
   - castanyes
 consumptionMoments:
@@ -55,5 +56,5 @@ Mantenir el producte en un lloc fresc, sec i protegit d’olors i de la llum sol
 
 ### Formats disponibles
 
-* **888FC010** · Bossa de 150 g · 4,30 €
-* **888FC011** · Bossa de 500 g · 16,00 €
+* Bossa de 150 g · 4,30 €
+* Bossa de 500 g · 16,00 €

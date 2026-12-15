@@ -5,6 +5,7 @@ permalink: /es/shop/products/marron-glace/
 title: "Marron glacé"
 description: "Castaña confitada de textura suave y azucarada. Uno de los productos más gourmet de la castaña por su sabor y su delicada elaboración. Ideal para paladares selectos."
 tagline: "Elaboración dulce y artesana para disfrutar de la castaña todo el año."
+subdescription: "Castaña confitada de textura suave, uno de los productos más gourmet."
 categories:
   - dolcos
 consumptionMoments:
@@ -52,8 +53,8 @@ Castaña confitada de textura suave y azucarada. Uno de los productos más gourm
 
 ### Formatos disponibles
 
-- **MG010** · 2 unidades · 3,60 €
+- 2 unidades · 3,60 €
 
-- **MG011** · 7 unidades · 200 g · 12,50 €
+- 7 unidades · 200 g · 12,50 €
 
-- **MG012** · Tarro de 42 unidades · 1 kg · 65,00 €
+- Tarro de 42 unidades · 1 kg · 65,00 €

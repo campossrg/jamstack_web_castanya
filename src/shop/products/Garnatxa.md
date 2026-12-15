@@ -2,6 +2,7 @@
 layout: product
 title: Garnatxa
 tagline: Garnatxa
+subdescription: "Vi dolç de garnatxa, per acompanyar postres i castanyes."
 outOfStock: false
 categories:
   - begudes

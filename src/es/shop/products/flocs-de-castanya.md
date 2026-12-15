@@ -5,6 +5,7 @@ permalink: /es/shop/products/flocs-de-castanya/
 title: "Copos de castaña"
 description: "Castaña deshidratada y laminada muy fina. Ideal para desayunos, para mezclar con yogures, para elaborar porridge o como topping para cremas y sopas."
 tagline: "Castaña de Viladrau transformada con cuidado artesanal."
+subdescription: "Castaña deshidratada y laminada, ideal para desayunos, yogures y porridge."
 categories:
   - castanyes
 consumptionMoments:
@@ -56,6 +57,6 @@ Mantener el producto en un lugar fresco, seco y protegido de olores y de la luz 
 
 ### Formatos disponibles
 
-- **888FC010** · Bolsa de 150 g · 4,30 €
+- Bolsa de 150 g · 4,30 €
 
-- **888FC011** · Bolsa de 500 g · 16,00 €
+- Bolsa de 500 g · 16,00 €

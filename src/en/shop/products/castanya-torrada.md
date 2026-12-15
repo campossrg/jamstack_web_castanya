@@ -5,6 +5,7 @@ permalink: /en/shop/products/castanya-torrada/
 title: "Roasted Chestnuts"
 description: "Castanya de Viladrau chestnuts, hand-picked in the forests of the Montseny Natural Park. Artisan-roasted over chestnut wood. CCPAE certified. Gluten-free."
 tagline: "Castanya de Viladrau, crafted with artisan care."
+subdescription: "Hand-picked Montseny chestnuts roasted over chestnut wood."
 categories:
   - castanyes
   - productes-estrella

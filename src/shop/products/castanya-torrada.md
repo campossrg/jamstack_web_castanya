@@ -3,6 +3,7 @@ permalink: /shop/products/castanya-torrada/
 layout: product
 title: Castanya torrada
 tagline: Castanya de Viladrau transformada amb cura artesanal.
+subdescription: "Castanyes recollides a mà al Montseny i torrades amb llenya de castanyer."
 outOfStock: false
 categories:
   - castanyes

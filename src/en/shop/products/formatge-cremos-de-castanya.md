@@ -5,6 +5,7 @@ permalink: /en/shop/products/formatge-cremos-de-castanya/
 title: "Creamy Chestnut Cheese"
 description: "Cheese wrapped in dried chestnut leaves, later macerated with chestnut liqueur. Ideal to eat on its own. Creamy texture with a sweet finish. The rind is edible, as it is seeded with healthy bacteria."
 tagline: "An artisan selection of local products with chestnut."
+subdescription: "Creamy cheese wrapped in chestnut leaves macerated with liqueur."
 categories:
   - elaborats-de-castanyes
 consumptionMoments:

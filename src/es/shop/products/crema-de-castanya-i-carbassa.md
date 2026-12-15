@@ -5,6 +5,7 @@ permalink: /es/shop/products/crema-de-castanya-i-carbassa/
 title: "Crema de castaña y calabaza"
 description: "Nueva crema de otoño elaborada con calabaza, castaña, boniato, zanahoria, cebolla, aceite de oliva virgen extra y sal marina. Todos los productos son de procedencia ecológica. Apta para veganos, sin gluten, sin huevo ni lácteos."
 tagline: "Elaboración dulce y artesana para disfrutar de la castaña todo el año."
+subdescription: "Crema de otoño con calabaza, castaña, boniato y aceite de oliva virgen extra."
 categories:
   - elaborats-de-castanyes
   - cremes

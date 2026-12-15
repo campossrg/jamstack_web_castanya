@@ -3,6 +3,7 @@ permalink: /shop/products/cervesa-de-castanya/
 layout: product
 title: Cervesa de castanya
 tagline: Beguda artesana amb castanya i gust de territori.
+subdescription: "Cervesa artesana d'alta fermentació amb castanya, refermentada en ampolla."
 outOfStock: true
 categories:
   - begudes

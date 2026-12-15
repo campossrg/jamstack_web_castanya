@@ -3,6 +3,7 @@ permalink: /shop/products/melmelada-de-castanya-i-gerds/
 layout: product
 title: Melmelada de castanya i gerds
 tagline: Elaboració dolça i artesana per gaudir la castanya tot l’any.
+subdescription: "Melmelada amb trossets de castanya i gerd, de sabor dolç i afruitat."
 categories:
   - elaborats-de-castanyes
   - dolcos

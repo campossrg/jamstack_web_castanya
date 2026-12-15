@@ -5,6 +5,7 @@ permalink: /es/shop/products/lot-mels-del-territori/
 title: "Lote Mieles del Territorio"
 description: "Un recorrido por las mieles del entorno: castaño, mil flores y bosque, cada una con su propio aroma y matiz."
 tagline: "La dulzura natural del paisaje del Montseny."
+subdescription: "Mieles de castaño, mil flores y bosque, cada una con su aroma."
 categories:
   - packs
 consumptionMoments:

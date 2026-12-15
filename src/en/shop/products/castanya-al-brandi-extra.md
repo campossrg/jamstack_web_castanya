@@ -5,6 +5,7 @@ permalink: /en/shop/products/castanya-al-brandi-extra/
 title: "Extra Chestnuts in Brandy"
 description: "Large-sized chestnuts."
 tagline: "A sweet, handcrafted preparation to enjoy chestnuts all year round."
+subdescription: "Large chestnuts macerated in brandy, for desserts and special moments."
 categories:
   - elaborats-de-castanyes
   - dolcos

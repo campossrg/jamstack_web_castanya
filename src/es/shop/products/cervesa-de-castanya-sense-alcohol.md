@@ -5,6 +5,7 @@ permalink: /es/shop/products/cervesa-de-castanya-sense-alcohol/
 title: "Cerveza de castaña sin alcohol"
 description: "Cerveza de alta fermentación. Sin pasteurizar. Puede presentar sedimentos por la presencia de levadura. Cerveza refermentada en botella. Sin alcohol."
 tagline: "Bebida artesana con castaña y sabor de territorio."
+subdescription: "Cerveza artesana de alta fermentación con castaña, sin alcohol."
 categories:
   - begudes
   - elaborats-de-castanyes

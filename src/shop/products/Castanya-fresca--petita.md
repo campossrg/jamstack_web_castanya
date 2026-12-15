@@ -2,6 +2,7 @@
 layout: product
 title: Castanya fresca  petita
 tagline: Castanya fresca
+subdescription: "Castanya fresca del Montseny de mida petita, collida a Viladrau."
 outOfStock: true
 categories:
   - castanyes

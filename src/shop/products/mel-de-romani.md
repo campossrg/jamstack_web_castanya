@@ -3,6 +3,7 @@ permalink: /shop/products/mel-de-romani/
 layout: product
 title: Mel de romaní
 tagline: Mel de caràcter intens vinculada al paisatge del Montseny.
+subdescription: "Mel clara, tonificant i estimulant natural per a l'aparell digestiu."
 categories:
   - elaborats-de-castanyes
   - dolcos

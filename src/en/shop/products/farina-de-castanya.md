@@ -5,6 +5,7 @@ permalink: /en/shop/products/farina-de-castanya/
 title: "Chestnut Flour"
 description: "Made from dehydrated chestnut and stone-milled. Suitable for coeliacs. Ideal for making bread, biscuits, cakes, crepes, béchamel, flans and sauces, as well as for thickening or making creams and soups."
 tagline: "Castanya de Viladrau, crafted with artisan care."
+subdescription: "Stone-milled flour, suitable for coeliacs, for bread, biscuits and cakes."
 categories:
   - castanyes
   - productes-estrella
@@ -54,6 +55,6 @@ A natural astringent when eaten uncooked. Highly recommended for people with dia
 
 ### Available formats
 
-- **FA010** · 200 g pouch · 4.20 €
+- 200 g pouch · 4.20 €
 
-- **FA012** · 1 kg bag · 19.00 €
+- 1 kg bag · 19.00 €

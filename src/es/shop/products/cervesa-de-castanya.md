@@ -5,6 +5,7 @@ permalink: /es/shop/products/cervesa-de-castanya/
 title: "Cerveza de castaña"
 description: "Cerveza de alta fermentación. Sin pasteurizar. Puede presentar sedimentos por la presencia de levadura. Cerveza refermentada en botella."
 tagline: "Bebida artesana con castaña y sabor de territorio."
+subdescription: "Cerveza artesana de alta fermentación con castaña, refermentada en botella."
 categories:
   - begudes
   - elaborats-de-castanyes

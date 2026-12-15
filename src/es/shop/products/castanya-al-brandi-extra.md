@@ -5,6 +5,7 @@ permalink: /es/shop/products/castanya-al-brandi-extra/
 title: "Castaña al brandy extra"
 description: "Castañas de gran tamaño."
 tagline: "Elaboración dulce y artesana para disfrutar de la castaña todo el año."
+subdescription: "Castañas de gran tamaño maceradas en brandy, para postres y momentos especiales."
 categories:
   - elaborats-de-castanyes
   - dolcos

@@ -5,6 +5,7 @@ permalink: /es/shop/products/oli-de-castanya/
 title: "Aceite de castaña"
 description: "Es un aceite de oliva arbequina macerado con nuestra castaña, de calibre mini, durante medio año."
 tagline: "Selección artesana de productos locales con castaña."
+subdescription: "Aceite de oliva arbequina macerado medio año con castaña."
 categories:
   - elaborats-de-castanyes
 consumptionMoments:

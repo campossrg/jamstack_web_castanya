@@ -5,6 +5,7 @@ permalink: /en/shop/products/mel-de-mil-flors/
 title: "Wildflower Honey"
 description: "Mild-coloured honey."
 tagline: "A bold, characterful honey tied to the Montseny landscape."
+subdescription: "Light-coloured honey with a delicate flavour."
 categories:
   - elaborats-de-castanyes
   - dolcos

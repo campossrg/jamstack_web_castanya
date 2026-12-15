@@ -5,6 +5,7 @@ permalink: /es/shop/products/mel-de-castanyer/
 title: "Miel de castaño"
 description: "Miel de color oscuro. Rica en minerales, favorece la circulación de la sangre."
 tagline: "Miel de carácter intenso vinculada al paisaje del Montseny."
+subdescription: "Miel de color oscuro, rica en minerales y de aroma intenso."
 categories:
   - elaborats-de-castanyes
   - dolcos
@@ -57,6 +58,6 @@ Miel de color oscuro. Rica en minerales, favorece la circulación de la sangre. 
 
 ### Formatos disponibles
 
-- **ME011** · Tarro de 50 g · 1,90 €
+- Tarro de 50 g · 1,90 €
 
-- **ME010** · Tarro de 500 g · 8,90 €
+- Tarro de 500 g · 8,90 €

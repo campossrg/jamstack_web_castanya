@@ -5,6 +5,7 @@ permalink: /en/shop/products/moscatell/
 title: "Muscatel"
 description: "Sweet in flavour, it is one of the typical drinks of the Catalan lands."
 tagline: "An artisan drink with chestnut and a taste of the land."
+subdescription: "Sweet wine, a typical drink of Catalan lands."
 categories:
   - begudes
   - elaborats-de-castanyes

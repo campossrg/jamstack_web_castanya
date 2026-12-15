@@ -5,6 +5,7 @@ permalink: /en/shop/products/cervesa-de-castanya-sense-alcohol/
 title: "Alcohol-Free Chestnut Beer"
 description: "Top-fermented beer. Unpasteurised. May develop sediment due to the presence of yeast. Bottle-conditioned beer. Alcohol-free."
 tagline: "An artisan drink with chestnut and a taste of the land."
+subdescription: "Top-fermented craft chestnut beer, alcohol-free."
 categories:
   - begudes
   - elaborats-de-castanyes

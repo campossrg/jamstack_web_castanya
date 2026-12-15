@@ -5,6 +5,7 @@ permalink: /en/shop/products/lot-mels-del-territori/
 title: "Local Honeys Set"
 description: "A journey through the honeys of the region: chestnut, wildflower and forest, each with its own aroma and nuance."
 tagline: "The natural sweetness of the Montseny landscape."
+subdescription: "Chestnut, wildflower and forest honeys, each with its own aroma."
 categories:
   - packs
 consumptionMoments:

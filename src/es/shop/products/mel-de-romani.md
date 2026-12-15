@@ -5,6 +5,7 @@ permalink: /es/shop/products/mel-de-romani/
 title: "Miel de romero"
 description: "Miel de color claro. Tonificante y estimulante natural para todo el aparato digestivo."
 tagline: "Miel de carácter intenso vinculada al paisaje del Montseny."
+subdescription: "Miel clara, tonificante y estimulante natural para el aparato digestivo."
 categories:
   - elaborats-de-castanyes
   - dolcos

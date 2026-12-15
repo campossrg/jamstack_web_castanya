@@ -5,6 +5,7 @@ permalink: /en/shop/products/mini-delicies/
 title: "Mini Delights"
 description: "A trio of mini jars to discover the sweetest side of chestnut: chestnut jam, chestnut and raspberry jam, and chestnut tree honey."
 tagline: "Small pleasures to discover or to give as a gift."
+subdescription: "Three mini jars: chestnut jam, chestnut and raspberry jam, and chestnut honey."
 categories:
   - packs
 consumptionMoments:

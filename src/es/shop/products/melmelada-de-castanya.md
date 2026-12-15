@@ -5,6 +5,7 @@ permalink: /es/shop/products/melmelada-de-castanya/
 title: "Mermelada de castaña"
 description: "De sabor dulce, con la textura de los trocitos de castaña. Ideal para acompañar tostadas y quesos, y también para elaborar repostería."
 tagline: "Elaboración dulce y artesana para disfrutar de la castaña todo el año."
+subdescription: "Mermelada dulce con trocitos de castaña, para tostadas, quesos y repostería."
 categories:
   - elaborats-de-castanyes
   - dolcos
@@ -49,6 +50,6 @@ De sabor dulce, con la textura de los trocitos de castaña. Ideal para acompaña
 
 ### Formatos disponibles
 
-- **ML010** · Tarro de 120 g · 6,11 €
+- Tarro de 120 g · 6,11 €
 
-- **ML011** · Tarro de 275 g · 6,11 €
+- Tarro de 275 g · 6,11 €

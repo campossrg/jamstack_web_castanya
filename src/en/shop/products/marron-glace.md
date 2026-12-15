@@ -5,6 +5,7 @@ permalink: /en/shop/products/marron-glace/
 title: "Marron Glacé"
 description: "Candied chestnut with a soft, sugary texture. One of the most gourmet chestnut products for its flavour and delicate preparation. Ideal for discerning palates."
 tagline: "A sweet, handcrafted preparation to enjoy chestnuts all year round."
+subdescription: "Candied chestnut with a soft texture, one of our most gourmet products."
 categories:
   - dolcos
 consumptionMoments:
@@ -52,8 +53,8 @@ Candied chestnut with a soft, sugary texture. One of the most gourmet chestnut p
 
 ### Available formats
 
-- **MG010** · 2 units · 3.60 €
+- 2 units · 3.60 €
 
-- **MG011** · 7 units · 200 g · 12.50 €
+- 7 units · 200 g · 12.50 €
 
-- **MG012** · Jar of 42 units · 1 kg · 65.00 €
+- Jar of 42 units · 1 kg · 65.00 €

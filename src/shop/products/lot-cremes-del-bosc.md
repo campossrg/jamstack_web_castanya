@@ -4,6 +4,7 @@ permalink: /shop/products/lot-cremes-del-bosc/
 title: "Lot Cremes del Bosc"
 description: "Una selecció cremosa i reconfortant de preparacions de castanya per untar, cuinar i gaudir sense presses."
 tagline: "Textures suaus amb tot el gust del Montseny."
+subdescription: "Preparacions cremoses de castanya per untar, cuinar i gaudir sense presses."
 categories:
   - packs
 consumptionMoments:

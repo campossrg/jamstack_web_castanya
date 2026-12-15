@@ -5,6 +5,7 @@ permalink: /en/shop/products/lot-essencia-crema-infusio-i-melmelada/
 title: "Essence Set: Cream, Infusion and Jam"
 description: "A set made up of three products: chestnut cream, chestnut infusion and chestnut jam."
 tagline: "An artisan selection of local products with chestnut."
+subdescription: "Chestnut cream, infusion and jam in a single set."
 categories:
   - packs
 consumptionMoments:

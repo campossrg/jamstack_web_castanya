@@ -5,6 +5,7 @@ permalink: /en/shop/products/crema-de-castanya-i-carbassa/
 title: "Chestnut and Pumpkin Cream"
 description: "A new autumn cream made with pumpkin, chestnut, sweet potato, carrot, onion, extra virgin olive oil and sea salt. All ingredients are of organic origin. Suitable for vegans, gluten-free, egg-free and dairy-free."
 tagline: "A sweet, handcrafted preparation to enjoy chestnuts all year round."
+subdescription: "Autumn cream with pumpkin, chestnut, sweet potato and extra virgin olive oil."
 categories:
   - elaborats-de-castanyes
   - cremes

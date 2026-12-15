@@ -5,6 +5,7 @@ permalink: /es/shop/products/lot-que-castanyazo/
 title: "Lote “Que Castañazo!”"
 description: "Lote formado por cinco productos, todos ellos con la castaña como ingrediente principal. Elaborados de manera artesanal y sin azúcares añadidos."
 tagline: "Selección artesana de productos locales con castaña."
+subdescription: "Cinco productos artesanos con la castaña como ingrediente principal, sin azúcares añadidos."
 categories:
   - packs
 consumptionMoments:

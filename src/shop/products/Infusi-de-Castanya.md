@@ -2,6 +2,7 @@
 layout: product
 title: Infusió de Castanya
 tagline: 'El Montseny a la tassa, Amb castanya, mel i herbes.'
+subdescription: "Infusió amb castanya, mel de castanyer, romaní, farigola i llimona."
 categories:
   - begudes
 consumptionMoments:

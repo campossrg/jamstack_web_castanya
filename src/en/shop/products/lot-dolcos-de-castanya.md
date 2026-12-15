@@ -5,6 +5,7 @@ permalink: /en/shop/products/lot-dolcos-de-castanya/
 title: "Sweet Chestnut Set"
 description: "A box of small pleasures with marron glacé, jams and creams to celebrate the sweetest side of chestnut."
 tagline: "A sweet gift with the flavour of the forest."
+subdescription: "Marron glacé, jams and creams in a box of small pleasures."
 categories:
   - packs
 consumptionMoments:

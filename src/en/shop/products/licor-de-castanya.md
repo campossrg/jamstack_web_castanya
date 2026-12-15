@@ -5,6 +5,7 @@ permalink: /en/shop/products/licor-de-castanya/
 title: "Chestnut Liqueur"
 description: "Ideal to accompany desserts, nuts, chestnuts and more."
 tagline: "An artisan drink with chestnut and a taste of the land."
+subdescription: "Chestnut liqueur to enjoy with desserts, nuts and chestnuts."
 categories:
   - begudes
   - elaborats-de-castanyes

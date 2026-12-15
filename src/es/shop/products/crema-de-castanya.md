@@ -5,6 +5,7 @@ permalink: /es/shop/products/crema-de-castanya/
 title: "Crema de castaña"
 description: "Ideal para acompañar carnes, sofritos y tostadas. Sin azúcar; su dulzor es suave y similar al del boniato al horno."
 tagline: "Elaboración dulce y artesana para disfrutar de la castaña todo el año."
+subdescription: "Crema sin azúcar, de dulzor suave, para acompañar carnes, sofritos y tostadas."
 categories:
   - elaborats-de-castanyes
   - cremes

@@ -5,6 +5,7 @@ permalink: /es/shop/products/castanya-torrada/
 title: "Castaña tostada"
 description: "Castañas de Viladrau recogidas a mano en los bosques del Parque Natural del Montseny. Tostadas artesanalmente con leña de castaño. Certificadas con el CCPAE. Sin gluten."
 tagline: "Castaña de Viladrau transformada con cuidado artesanal."
+subdescription: "Castañas recogidas a mano en el Montseny y tostadas con leña de castaño."
 categories:
   - castanyes
   - productes-estrella

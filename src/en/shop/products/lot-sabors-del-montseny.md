@@ -5,6 +5,7 @@ permalink: /en/shop/products/lot-sabors-del-montseny/
 title: "Montseny Flavours Set"
 description: "A taste of the region with cheeses and cured meats where chestnut adds a distinctive, deep touch."
 tagline: "A gourmet selection to share at the table."
+subdescription: "Cheeses and cured meats where chestnut adds a distinctive touch."
 categories:
   - packs
 consumptionMoments:

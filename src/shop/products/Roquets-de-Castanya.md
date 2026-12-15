@@ -2,6 +2,7 @@
 layout: product
 title: Roquets de Castanya
 tagline: Roquets de Castanya
+subdescription: "Castanya confitada banyada amb xocolata negra."
 categories:
   - dolcos
   - productes-estrella

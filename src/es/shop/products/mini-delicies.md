@@ -5,6 +5,7 @@ permalink: /es/shop/products/mini-delicies/
 title: "Mini Delicias"
 description: "Un trío de mini tarros para descubrir la cara más dulce de la castaña: mermelada de castaña, mermelada de castaña y frambuesas y miel de castaño."
 tagline: "Pequeños placeres para descubrir o para regalar."
+subdescription: "Tres mini botes: mermelada de castaña, mermelada de castaña y frambuesa y miel de castaño."
 categories:
   - packs
 consumptionMoments:

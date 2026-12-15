@@ -5,6 +5,7 @@ permalink: /en/shop/products/lot-begudes-del-montseny/
 title: "Montseny Drinks Set"
 description: "A selection to toast with the character of the forest: artisan beers and chestnut liqueur to share in good company."
 tagline: "Liquid flavours with a chestnut soul."
+subdescription: "Craft beers and chestnut liqueur to share in good company."
 categories:
   - packs
 consumptionMoments:

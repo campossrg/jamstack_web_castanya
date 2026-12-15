@@ -5,6 +5,7 @@ permalink: /es/shop/products/cervesa-torrent-sureda/
 title: "Cerveza Torrent “Sureda”"
 description: "La cerveza “Sureda” es más que una cerveza. Recogiendo los ingredientes del paisaje mediterráneo de un bosque de alcornoques, no hemos querido hacer una cerveza más, sino encontrar el umami de nuestra cerveza."
 tagline: "Bebida artesana con castaña y sabor de territorio."
+subdescription: "Cerveza inspirada en los ingredientes de un bosque de alcornoques mediterráneo."
 categories:
   - begudes
   - elaborats-de-castanyes

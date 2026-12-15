@@ -5,6 +5,7 @@ permalink: /en/shop/products/cervesa-torrent-sureda/
 title: "Torrent “Sureda” Beer"
 description: "The “Sureda” beer is more than just a beer. Drawing on the ingredients of the Mediterranean landscape of a cork oak forest, we set out not to make just another beer, but to find the umami of our beer."
 tagline: "An artisan drink with chestnut and a taste of the land."
+subdescription: "Beer inspired by the ingredients of a Mediterranean cork oak forest."
 categories:
   - begudes
   - elaborats-de-castanyes

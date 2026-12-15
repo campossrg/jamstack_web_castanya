@@ -5,6 +5,7 @@ permalink: /en/shop/products/melmelada-de-castanya-i-gerds/
 title: "Chestnut and Raspberry Jam"
 description: "The aroma recalls a forest-fruit jam. The slightly grainy texture makes the raspberry and chestnut evident. It has a sweet flavour with a fruity touch and brown and pink hues. Pairs very well with cheese."
 tagline: "A sweet, handcrafted preparation to enjoy chestnuts all year round."
+subdescription: "Jam with pieces of chestnut and raspberry, sweet and fruity."
 categories:
   - elaborats-de-castanyes
   - dolcos

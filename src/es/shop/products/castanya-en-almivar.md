@@ -5,6 +5,7 @@ permalink: /es/shop/products/castanya-en-almivar/
 title: "Castaña en almíbar"
 description: "Castañas conservadas en almíbar. Ideales para postres, para acompañar flanes, yogur, nata, etc. También se pueden utilizar en la elaboración de pasteles."
 tagline: "Castaña de Viladrau transformada con cuidado artesanal."
+subdescription: "Castañas enteras en un almíbar suave, ideales para postres, flanes y pasteles."
 categories:
   - elaborats-de-castanyes
   - dolcos

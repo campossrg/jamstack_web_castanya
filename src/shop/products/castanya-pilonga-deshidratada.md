@@ -3,6 +3,7 @@ permalink: /shop/products/castanya-pilonga-deshidratada/
 layout: product
 title: Secallona (castanya deshidratada)
 tagline: Castanya de Viladrau transformada amb cura artesanal.
+subdescription: "Castanya seca, també coneguda com a pilonga; cal hidratar-la abans de consumir-la."
 categories:
   - castanyes
 consumptionMoments:
@@ -50,5 +51,5 @@ Es pot menjar crua, llepant-la com un caramel. Excel·lent per acompanyar esfor�
 
 ### Formats disponibles
 
-* **SE010** · Bossa de 200 g · 4,20 €
-* **SE0101** · Bossa d’1 kg · 19,00 €
+* Bossa de 200 g · 4,20 €
+* Bossa d’1 kg · 19,00 €

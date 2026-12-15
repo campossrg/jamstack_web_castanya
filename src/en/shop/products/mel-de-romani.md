@@ -5,6 +5,7 @@ permalink: /en/shop/products/mel-de-romani/
 title: "Rosemary Honey"
 description: "Light-coloured honey. A natural tonic and stimulant for the whole digestive system."
 tagline: "A bold, characterful honey tied to the Montseny landscape."
+subdescription: "Light honey, a natural tonic and stimulant for the digestive system."
 categories:
   - elaborats-de-castanyes
   - dolcos

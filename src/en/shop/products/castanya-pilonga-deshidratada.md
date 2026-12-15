@@ -5,6 +5,7 @@ permalink: /en/shop/products/castanya-pilonga-deshidratada/
 title: "Dehydrated Dried Chestnuts (Pilonga)"
 description: "Dried chestnuts, also known as “pilonga”. Must be soaked beforehand for at least 8 hours. Once rehydrated, they can be eaten directly, added to salads, used to make plant-based drinks, or turned into creams, stews, rice dishes or soups."
 tagline: "Castanya de Viladrau, crafted with artisan care."
+subdescription: "Dried chestnut, also known as pilonga; it needs to be rehydrated before use."
 categories:
   - castanyes
 consumptionMoments:
@@ -51,6 +52,6 @@ Can be eaten raw, sucked like a sweet. Excellent to fuel long-duration efforts s
 
 ### Available formats
 
-- **SE010** · 200 g bag · 4.20 €
+- 200 g bag · 4.20 €
 
-- **SE0101** · 1 kg bag · 19.00 €
+- 1 kg bag · 19.00 €

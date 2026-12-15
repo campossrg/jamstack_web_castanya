@@ -5,6 +5,7 @@ permalink: /es/shop/products/melmelada-de-castanya-i-gerds/
 title: "Mermelada de castaña y frambuesas"
 description: "El aroma recuerda a una mermelada de frutos del bosque. La textura ligeramente granulada evidencia la frambuesa y la castaña. Tiene un sabor dulce con un toque afrutado y colores marrones y rosados. Combina muy bien con quesos."
 tagline: "Elaboración dulce y artesana para disfrutar de la castaña todo el año."
+subdescription: "Mermelada con trocitos de castaña y frambuesa, de sabor dulce y afrutado."
 categories:
   - elaborats-de-castanyes
   - dolcos

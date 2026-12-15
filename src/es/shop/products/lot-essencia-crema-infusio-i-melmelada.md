@@ -5,6 +5,7 @@ permalink: /es/shop/products/lot-essencia-crema-infusio-i-melmelada/
 title: "Lote Esencia: crema, infusión y mermelada"
 description: "Lote formado por tres productos: crema de castaña, infusión de castaña y mermelada de castaña."
 tagline: "Selección artesana de productos locales con castaña."
+subdescription: "Crema, infusión y mermelada de castaña en un solo lote."
 categories:
   - packs
 consumptionMoments:

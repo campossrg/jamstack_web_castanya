@@ -5,6 +5,7 @@ permalink: /es/shop/products/licor-de-castanya/
 title: "Licor de castaña"
 description: "Ideal para acompañar postres, frutos secos, castañas, etc."
 tagline: "Bebida artesana con castaña y sabor de territorio."
+subdescription: "Licor de castaña para acompañar postres, frutos secos y castañas."
 categories:
   - begudes
   - elaborats-de-castanyes

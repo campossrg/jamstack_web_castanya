@@ -4,6 +4,7 @@ permalink: /shop/products/marron-glace/
 title: "Marron glacé"
 description: "Castanya confitada de textura suau i ensucrada. Un dels productes més gurmet de la castanya pel seu gust i la seva delicada elaboració. Ideal per a paladars selectes."
 tagline: "Elaboració dolça i artesana per gaudir la castanya tot l’any."
+subdescription: "Castanya confitada de textura suau, un dels productes més gurmet."
 categories:
   - dolcos
 consumptionMoments:
@@ -51,8 +52,8 @@ Castanya confitada de textura suau i ensucrada. Un dels productes més gurmet de
 
 ### Formats disponibles
 
-- **MG010** · 2 unitats · 3,60 €
+- 2 unitats · 3,60 €
 
-- **MG011** · 7 unitats · 200 g · 12,50 €
+- 7 unitats · 200 g · 12,50 €
 
-- **MG012** · Pot de 42 unitats · 1 kg · 65,00 €
+- Pot de 42 unitats · 1 kg · 65,00 €

@@ -54,9 +54,9 @@ footerVariant: projecte-newsletter
       </div>
 
       <aside class="product-detail__aside{% if asideClass %} {{ asideClass }}{% endif %}">
-        <p class="product-detail__brand">{{ i18n[lang].productBrandLine | safe }}</p>
-        <h1 class="product-detail__title{% if titleClass %} {{ titleClass }}{% endif %}">{{ title }}</h1>
-        <p class="product-detail__tagline{% if taglineClass %} {{ taglineClass }}{% endif %}">{{ tagline }}</p>
+        <h1 class="product-detail__brand">{{ title }}</h1>
+        <p class="product-detail__title{% if titleClass %} {{ titleClass }}{% endif %}">{{ tagline }}</p>
+        {% if subdescription %}<p class="product-detail__tagline{% if taglineClass %} {{ taglineClass }}{% endif %}">{{ subdescription }}</p>{% endif %}
 
         {% if isOutOfStock %}
           <p class="product-detail__stock-banner">{{ stockBannerText }}</p>

@@ -5,6 +5,7 @@ permalink: /en/shop/products/mel-de-castanyer/
 title: "Chestnut Tree Honey"
 description: "Dark-coloured honey. Rich in minerals, it supports blood circulation."
 tagline: "A bold, characterful honey tied to the Montseny landscape."
+subdescription: "Dark honey, rich in minerals with an intense aroma."
 categories:
   - elaborats-de-castanyes
   - dolcos
@@ -57,6 +58,6 @@ Dark-coloured honey. Rich in minerals, it supports blood circulation. Ideal for 
 
 ### Available formats
 
-- **ME011** · 50 g jar · 1.90 €
+- 50 g jar · 1.90 €
 
-- **ME010** · 500 g jar · 8.90 €
+- 500 g jar · 8.90 €

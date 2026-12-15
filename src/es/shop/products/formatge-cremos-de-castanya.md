@@ -5,6 +5,7 @@ permalink: /es/shop/products/formatge-cremos-de-castanya/
 title: "Queso cremoso de castaña"
 description: "Queso envuelto en hojas de castaño secadas y posteriormente maceradas con licor de castaña. Ideal para comer solo. Textura cremosa con un toque dulce al final. La corteza se puede consumir porque está sembrada con bacterias sanas."
 tagline: "Selección artesana de productos locales con castaña."
+subdescription: "Queso cremoso envuelto en hojas de castaño maceradas con licor."
 categories:
   - elaborats-de-castanyes
 consumptionMoments:

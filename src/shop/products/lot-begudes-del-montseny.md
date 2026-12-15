@@ -4,6 +4,7 @@ permalink: /shop/products/lot-begudes-del-montseny/
 title: "Lot Begudes del Montseny"
 description: "Una selecció per brindar amb el caràcter del bosc: cerveses artesanes i licor de castanya per compartir en bona companyia."
 tagline: "Sabors líquids amb ànima de castanya."
+subdescription: "Cerveses artesanes i licor de castanya per brindar en bona companyia."
 categories:
   - packs
 consumptionMoments:

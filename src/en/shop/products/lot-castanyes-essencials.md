@@ -5,6 +5,7 @@ permalink: /en/shop/products/lot-castanyes-essencials/
 title: "Essential Chestnuts Set"
 description: "Three ways to enjoy chestnut: whole, in flakes and as flour, to fill the kitchen with recipes rooted in tradition."
 tagline: "Chestnut in its most versatile formats."
+subdescription: "Whole chestnuts, flakes and flour for cooking with roots."
 categories:
   - packs
 consumptionMoments:

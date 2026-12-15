@@ -137,7 +137,6 @@ module.exports = {
     breadcrumbBotiga: "Botiga",
     productGalleryAria: "Galeria del producte",
     productVista: "vista",
-    productBrandLine: "CASTANYA DE<br />VILADRAU TORRADA",
 
     // recipe.njk
     recipeBack: "← Tornar",
@@ -329,7 +328,6 @@ module.exports = {
     breadcrumbBotiga: "Tienda",
     productGalleryAria: "Galería del producto",
     productVista: "vista",
-    productBrandLine: "CASTAÑA DE<br />VILADRAU TOSTADA",
 
     // recipe.njk
     recipeBack: "← Volver",
@@ -521,7 +519,6 @@ module.exports = {
     breadcrumbBotiga: "Shop",
     productGalleryAria: "Product gallery",
     productVista: "view",
-    productBrandLine: "ROASTED VILADRAU<br />CHESTNUT",
 
     // recipe.njk
     recipeBack: "← Back",

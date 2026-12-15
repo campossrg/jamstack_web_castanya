@@ -5,6 +5,7 @@ permalink: /es/shop/products/lot-castanyes-essencials/
 title: "Lote Castañas Esenciales"
 description: "Tres maneras de disfrutar la castaña: entera, en copos y en harina, para llenar la cocina de recetas con raíz."
 tagline: "La castaña en sus formatos más versátiles."
+subdescription: "Castaña entera, en copos y en harina para cocinar con raíces."
 categories:
   - packs
 consumptionMoments:

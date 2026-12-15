@@ -5,6 +5,7 @@ permalink: /es/shop/products/moscatell/
 title: "Moscatel"
 description: "De sabor dulce, es una de las bebidas típicas de las tierras catalanas."
 tagline: "Bebida artesana con castaña y sabor de territorio."
+subdescription: "Vino dulce, una bebida típica de las tierras catalanas."
 categories:
   - begudes
   - elaborats-de-castanyes

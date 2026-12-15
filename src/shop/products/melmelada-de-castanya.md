@@ -3,6 +3,7 @@ permalink: /shop/products/melmelada-de-castanya/
 layout: product
 title: Melmelada de castanya
 tagline: Elaboració dolça i artesana per gaudir la castanya tot l’any.
+subdescription: "Melmelada dolça amb trossets de castanya, per a torrades, formatges i pastisseria."
 categories:
   - dolcos
   - elaborats-de-castanyes
@@ -48,5 +49,5 @@ De sabor dolç, amb la textura dels trossets de castanya. Ideal per acompanyar t
 
 ### Formats disponibles
 
-* **ML010** · Pot de 120 g · 6,10 €
-* **ML011** · Pot de 275 g · 6,10 €
+* Pot de 120 g · 6,10 €
+* Pot de 275 g · 6,10 €
