@@ -4,19 +4,19 @@ name: visits
 footerVariant: visits-newsletter
 tags:
   - visitActivities
-order: 4
 title: TASTET
+order: 4
 permalink: /visits/tastet/
 cardImage: /assets/images/gallery/visites/visita-guiada.jpg
 cardImageAlt: Tastet de productes de castanya
-cardDescription: Experimenta en un tast tot el món gurmet que té la castanya. A través de cinc productes locals, tots amb castanya.
+cardDescription: 'Experimenta en un tast tot el món gurmet que té la castanya. A través de cinc productes locals, tots amb castanya.'
 heroImage: /assets/images/gallery/visites/visita-guiada.jpg
 heroImageAlt: Taula de tast de productes de castanya
 galleryButtonLabel: VEURE GALERIA DE FOTOS
 reservationPrompt: ENVIA UNA SOL.LICITUD DE RESERVA
 reservationPrimaryLabel: RESERVA EL TEU TASTET
 reservationPrimaryLink: /contact/
-whatsappLink: https://wa.me/34608131199?text=Hola%2C%20m%27interessa%20el%20Tastet%20de%20productes%20de%20castanya.
+whatsappLink: 'https://wa.me/34608131199?text=Hola%2C%20m%27interessa%20el%20Tastet%20de%20productes%20de%20castanya.'
 emailAddress: info@castanyadeviladrau.cat
 phoneNumber: +34 608 13 11 99
 bookingHighlights:
@@ -25,25 +25,25 @@ bookingHighlights:
 personsMin: 2
 personsMax: 8
 duration: 45 min
-priceFrom: 20€
+priceFrom: 15€
 priceNote: segons nombre de persones
 difficulty: Nivell facil
 kidFriendly: Apte per nens
 languages: Cat - Esp - Ang
-overviewIntro: Una degustacio comentada per descobrir textures, aromes i aplicacions diferents de la castanya a traves de productes seleccionats del territori.
+overviewIntro: 'Una degustacio comentada per descobrir textures, aromes i aplicacions diferents de la castanya a traves de productes seleccionats del territori.'
 itinerary:
   - time: 12.00H
     title: Presentacio dels productes
-    description: Introduccio als formats, procedencies i maridatges possibles.
+    description: 'Introduccio als formats, procedencies i maridatges possibles.'
   - time: 12.10H - 12.35H
     title: Tast guiat
-    description: Degustacio de cinc productes amb explicacio de sabors, usos i particularitats.
+    description: 'Degustacio de cinc productes amb explicacio de sabors, usos i particularitats.'
   - time: 12.35H - 12.45H
     title: Tancament i recomanacions
     description: Espai per resoldre dubtes i descobrir idees per integrar la castanya en el dia a dia.
 pricing:
-  - group: 2
-    price: 25€
+  - group: 1
+    price: 15€
   - group: 4
     price: 22€
   - group: 6
@@ -66,46 +66,46 @@ experienceHighlightsSection:
   title: ENRIQUEIX LA TEVA AVENTURA AL MONTSENY
   intro: Detalls que fan que cada visita a la castanyeda sigui única.
   items:
-    - title: LA CASTANYERA
-      image: /assets/images/gallery/visites/visites_guiades_1.jpg
+    - image: /assets/images/gallery/visites/visites_guiades_1.jpg
       imageAlt: Castanyera al Montseny
+      title: LA CASTANYERA
       text: |
         Vols viure una experiencia immersiva i unica? Endinsa't al bosc i deixa't sorprendre per la presencia magica de la Castanyera, que t'acompanyara amb histories, tradicions i l'aroma de les castanyes acabades de torrar. Completa la teva visita amb un toc autentic i inoblidable. Viu un dia rodo ple de natura, llegenda i emocio!
-    - title: EXPERIENCIA ANTIESTRES
-      image: /assets/images/gallery/visites/visites_guiades_2.jpg
+    - image: /assets/images/gallery/visites/visites_guiades_2.jpg
       imageAlt: Detall de castanyer al bosc
+      title: EXPERIENCIA ANTIESTRES
       text: |
         Necessites alliberar-te de l'estres i reconnectar amb la natura?
 
         Vine a viure una experiencia diferent als nostres boscos: apren a **tallar arbres** amb les teves propies mans, descobreix com es **calcula l'edat** d'aquests essers vius i deixa't guiar pels nostres experts, que et facilitaran totes les eines i coneixements. Gaudiras del silenci del bosc, de la forca de la natura i sortiras renovat, amb l'energia ben carregada!
-    - title: APAT
-      image: /assets/images/gallery/visites/visites_guiades_3.jpg
+    - image: /assets/images/gallery/visites/visites_guiades_3.jpg
       imageAlt: Apat amb productes de castanya
+      title: APAT
       text: |
         **Completa la teva visita amb un apat inoblidable.** Pots escollir entre un **esmorzar** per comencar el dia amb energia, o d'un **dinar** per assaborir la tradicio. Gaudiras d'una autentica experiencia 360 graus degustant els millors plats de la zona, elaborats amb castanya com a protagonista. **Una sorpresa de sabors que no oblidaras!**
-    - title: ARBRE DE CASTANYER
-      image: /assets/images/gallery/visites/visites_guiades_banner.jpg
+    - image: /assets/images/gallery/visites/visites_guiades_banner.jpg
       imageAlt: Arbre de castanyer
+      title: ARBRE DE CASTANYER
       text: |
         **Endu-te un trosset de bosc a casa!** Amb la teva visita pots afegir aquest suplement i emportar-te un **castanyer petit** criat al nostre centre. Podras escollir el teu arbre i cuidar-lo perque creixi fort, contribuint aixi a preservar una especie tan especial i estimada. **Junts fem creixer el futur dels nostres boscos!**
 reviewsSection:
-  eyebrow: ""
-  title: ""
-  ratingLabel: ★ 4,79, · 1506 EVALUACIONS DE LA VISITA
-  ratingValue: ""
-  sourceLabel: ""
+  eyebrow: ''
+  title: ''
+  ratingLabel: '★ 4,79, · 1506 EVALUACIONS DE LA VISITA'
+  ratingValue: ''
+  sourceLabel: ''
   reviews:
-    - quote: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.
+    - quote: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.'
       author: Maria Sheferd
       date: 19/04/2024
       avatar: /assets/images/logo-maria.png
       avatarAlt: Maria Sheferd
-    - quote: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.
+    - quote: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.'
       author: Maria Sheferd
       date: 19/04/2024
       avatar: /assets/images/logo-maria.png
       avatarAlt: Maria Sheferd
-    - quote: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.
+    - quote: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.'
       author: Maria Sheferd
       date: 19/04/2024
       avatar: /assets/images/logo-maria.png
@@ -125,6 +125,6 @@ La sessio esta pensada per a persones curioses, grups reduits i visites que busq
 
 ### Hi trobaras
 
-- Productes dolcos i salats elaborats amb castanya.
-- Explicacions senzilles sobre origen, transformacio i possibles usos.
-- Un format agil, ideal per complementar altres activitats o visites curtes.
+* Productes dolcos i salats elaborats amb castanya.
+* Explicacions senzilles sobre origen, transformacio i possibles usos.
+* Un format agil, ideal per complementar altres activitats o visites curtes.
