@@ -4,7 +4,7 @@ name: visits
 footerVariant: visits-newsletter
 tags:
   - visitActivities
-title: 'FINCA DE LA CASTANYA: HISTÒRIA I TAST ARTESÀ'
+title: TASTET DE PRODUCTES DE CASTANYA
 order: 3
 permalink: /visits/finca-castanya-historia-i-tast/
 cardImage: /assets/images/gallery/visites/visites_guiades_3.jpg
@@ -42,14 +42,8 @@ itinerary:
     title: Tast artesa
     description: Degustacio guiada de diferents elaboracions amb castanya.
 pricing:
-  - group: 2
-    price: 42€
   - group: 1
     price: 15€
-  - group: 6
-    price: 28€
-  - group: 8
-    price: 24€
 includedServices: |
   - Visita guiada per la finca i els espais de treball.
   - Tast de productes artesans.
