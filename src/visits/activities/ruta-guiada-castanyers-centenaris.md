@@ -41,6 +41,9 @@ itinerary:
   - time: 11.30H - 12.00H
     title: Tast de productes artesans
     description: Tancament amb degustacio de productes elaborats amb castanya i espai per preguntes.
+pricing:
+  - group: 1
+    price: 22€
 includedServices: |
   - Guia interpretativa durant tota l'experiencia.
   - Degustacio final de productes de castanya.
