@@ -4,7 +4,7 @@ name: visits
 footerVariant: visits-newsletter
 tags:
   - visitActivities
-title: TASTET
+title: TAST DE PRODUCTES DE CASTANYA
 order: 4
 permalink: /visits/tastet/
 cardImage: /assets/images/gallery/visites/visita-guiada.jpg
@@ -44,12 +44,6 @@ itinerary:
 pricing:
   - group: 1
     price: 15€
-  - group: 4
-    price: 22€
-  - group: 6
-    price: 20€
-  - group: 8
-    price: 18€
 includedServices: |
   - Tast guiat de cinc productes amb castanya.
   - Explicacio de processos, ingredients i aplicacions.
